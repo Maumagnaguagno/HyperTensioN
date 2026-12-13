@@ -537,7 +537,7 @@ digraph "basic" {
 
   def test_cpp
     ['g++', 'clang++'].each {|cc|
-      next unless system("#{cc} -v")
+      next unless system(cc, '-v')
       ['jshop', 'hddl'].each {|type|
         native_execution_tests(
           "examples/basic/basic.#{type}",
